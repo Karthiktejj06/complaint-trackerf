@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Online Complaint Tracker</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Online Complaint Tracker</h1>
+
+   
+    <div class="nav-buttons">
+      <a href="/admin" class="btn admin-btn">Go to Admin Panel</a>
+      <a href="/admin" class="btn view-btn">View Complaints</a>
+    </div>
+
+    <h2>Submit a Complaint</h2>
+
+    <form id="complaintForm">
+      <label>Full Name *</label>
+      <input type="text" id="fullName" required>
+
+      <label>Email Address *</label>
+      <input type="email" id="email" required>
+
+      <label>Subject *</label>
+      <input type="text" id="subject" required>
+
+      <label>Description *</label>
+      <textarea id="description" rows="5" required></textarea>
+
+      <button type="submit" class="submit-btn">Submit Complaint</button>
+    </form>
+
+    <p id="message"></p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,15 @@
+{
+  "name": "online-complaint-tracker",
+  "version": "1.0.0",
+  "description": "Minor Project 1 - Online Complaint / Issue Tracker System",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "author": "Karthik",
+  "license": "ISC",
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
